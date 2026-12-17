@@ -45,9 +45,38 @@ fit_p <- fit_quantile_moments(
 
 ## Installation
 
+Install the released version directly from GitHub:
+
 ```r
-install.packages("qomle", repos = NULL, type = "source")
+install.packages("remotes")
+remotes::install_github(
+  "diaogq/qomle@v0.5.3",
+  upgrade = "never",
+  build_vignettes = FALSE
+)
 ```
+
+Then verify the installation:
+
+```r
+library(qomle)
+packageVersion("qomle")
+```
+
+To install a downloaded source tarball instead, replace the example path with
+the location of the downloaded file:
+
+```r
+install.packages(
+  "path/to/qomle_0.5.3.tar.gz",
+  repos = NULL,
+  type = "source"
+)
+```
+
+Because `qomle` contains C++ code, installation from source requires a working
+C++ toolchain (Rtools on Windows, Xcode Command Line Tools on macOS, or the
+appropriate compiler and R development packages on Linux).
 
 ## Example
 
