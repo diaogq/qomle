@@ -1,0 +1,15 @@
+citHeader("To cite qomle in publications, use:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "qomle: Likelihood-Based Moment Estimation from Quantiles and Order Statistics",
+  author = c(
+    person("Guoqing", "Diao"),
+    person("Margaret", "Gamalo", email = "Margaret.Gamalo@pfizer.com")
+  ),
+  year = "2026",
+  note = "R package version 0.5.3"
+)
+
+citFooter("The individual reconstruction methods remain attributable to their original publications; see REFERENCES.md in the installed package.")
+

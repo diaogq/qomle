@@ -1,0 +1,33 @@
+Package: qomle
+Type: Package
+Title: Likelihood-Based Moment Estimation from Quantiles and Order
+        Statistics
+Version: 0.5.3
+Authors@R: c(
+    person("Guoqing", "Diao", role = c("aut", "cre"),
+        email = "gdiao@gwu.edu"),
+    person("Margaret", "Gamalo", role = "aut",
+        email = "Margaret.Gamalo@pfizer.com")
+    )
+Author: Guoqing Diao [aut, cre],
+  Margaret Gamalo [aut] <Margaret.Gamalo@pfizer.com>
+Maintainer: Guoqing Diao <gdiao@gwu.edu>
+Description: Fits parametric distributions to reported sample quantiles using
+    a joint order-statistic likelihood. One or more candidate distributions
+    may be supplied, with selection by the Akaike or Bayesian information
+    criterion. The fitted distribution is used to reconstruct the sample mean
+    and standard deviation. Parametric bootstrap inference can repeat fitting
+    and model selection within each bootstrap sample. Direct median-based
+    pooling is also provided through median-of-medians and weighted-median
+    procedures. Published comparison methods include weighted quantile and
+    full-covariance minimum-distance estimators.
+License: GPL-3
+Encoding: UTF-8
+Imports: Rcpp
+LinkingTo: Rcpp
+Suggests: estmeansd (>= 1.0.1), metaBLUE (>= 1.0.0), testthat (>=
+        3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: yes
+Packaged: 2026-12-14 02:46:25 UTC; gdiao
